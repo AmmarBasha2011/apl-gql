@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة gql للغة APL
 
 عميل GraphQL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gql`.
